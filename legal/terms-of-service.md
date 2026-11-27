@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last updated:** 2026-11-12
+**Last updated:** 2026-11-13
 
 ## 1. General
 
@@ -26,11 +26,11 @@
 
 ## 3. User accounts
 
-3.1 You sign in with the method we support on your device (for example Sign in with Apple on Apple devices).
+3.1 You sign in with the method we support on your device (for example Sign in with Apple or Google on iOS).
 
-3.2 You are responsible for your device and platform account security. You may upload an optional avatar from photos you select; platform sign-in does not provide an avatar.
+3.2 You are responsible for your device and platform account security. You may edit your first and last name and select an optional profile photo. Huloloo saves your changes with your account and caches them on your signed-in device.
 
-3.3 **Apple Sign In:** We do **not** collect or store your Apple email address. Account support uses your in-app data and, if you contact us, the email **you** choose to send.
+3.3 **Platform sign-in:** We use your verified Apple or Google identifier to recognize your account. We do not use or store your email address from platform sign-in. Account support uses your in-app data and, if you contact us, the email **you** choose to send.
 
 3.4 **Optional device lock:** You may enable Face ID, Touch ID or equivalent local authentication to require verification before opening Huloloo App. Biometrics are handled by your device operating system, not by us.
 
@@ -81,7 +81,7 @@ These provisions apply when you obtain Huloloo App from the Apple App Store or, 
 
 ## 10. Ending use and retention
 
-10.1 We keep consultation messages and health records long term. Each new health summary uses available past tongue analyses, daily records, and follow-up answers alongside current information. You can withdraw AI consent and delete selected records or your account under Data Management. Confirmed deletions take effect in active systems during the request. The Privacy Policy explains backup retention and the effect of withdrawing consent.
+10.1 We keep consultation messages and health records long term. Each new health summary uses available past tongue analyses, daily records, and follow-up answers alongside current information. In Settings, open Permissions to withdraw AI consent or Data Management to delete selected records or your account. Confirmed deletions take effect in active systems during the request. The Privacy Policy explains backup retention and the effect of withdrawing consent.
 
 10.2 You may stop using Huloloo App at any time.
 

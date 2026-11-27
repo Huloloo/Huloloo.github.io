@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** 2026-11-12
+**Last updated:** 2026-11-13
 
 ## Permissions
 
@@ -8,8 +8,8 @@
 | --- | --- | --- | --- | --- |
 | Internet | Yes | Sign-in, sync health records, consultation and tongue analysis, security | Data sent to our servers and, with your consent, to third-party AI APIs we describe below | Core online features do not work |
 | Camera | No | Take a tongue photo when you choose that option | Photo used only after you confirm; not recorded with audio | You can still pick an existing photo |
-| Photos / gallery | No | Select a tongue photo or optional avatar | iOS controls the access you grant. Huloloo reads only the image you select to upload | Avatar or gallery-based tongue upload unavailable |
-| Device sign-in (e.g. Sign in with Apple) | Yes for account features | Create and secure your account | We receive platform identifiers and auth tokens, not your platform password | Account-based features unavailable |
+| Photos / gallery | No | Select a tongue photo or optional avatar | Huloloo reads only the image you choose. The selected avatar is uploaded after you confirm and is cached on your device. The tongue photo is sent for analysis when you confirm | Avatar selection or gallery-based tongue analysis unavailable |
+| Account sign-in (Apple or Google) | Yes for account features | Create and secure your account | We receive platform identifiers and auth tokens, not your platform password | Account-based features unavailable |
 | Local authentication (e.g. Face ID / Touch ID) | No | Optional lock when opening Huloloo App (shipped and available in settings) | Biometrics are verified only on your device by the OS; we do not receive or store biometric templates | Optional app lock unavailable |
 | Contacts, microphone, location | No | — | Not requested | — |
 
@@ -18,10 +18,11 @@
 | Data type | Collected | Purpose | Retention |
 | --- | --- | --- | --- |
 | Account sign-in data | Yes | Account, security, linking your records | Until account deletion |
-| Apple Sign In email | **No** | — | **Not collected or stored** |
-| Optional profile information | If you enter a name, provide a birth year, or select an avatar | Display the name and image you choose and process submitted profile details | Until removed or the account is deleted |
+| Email from Apple or Google sign-in | **No** | — | **Not used or stored** |
+| Optional first and last name | If you provide a name | Display your chosen name and sync it across devices signed into the same Huloloo account | Until replaced, removed, or the account is deleted |
+| Optional avatar | If you select and confirm a photo | Store it with your account and cache it on your signed-in device | Until replaced, removed, or the account is deleted |
 | Consultation messages and health records you enter | Yes | Consultation, records, analysis and history | Kept long term until you delete the relevant records or your account |
-| Optional date of birth | If you use cultural reference feature | Five-elements cultural reference only | Same as other records |
+| Optional date of birth | If you enter it in Profile or Five Elements | Saved to your Five Elements profile and cached on your device for future calculations | Until you delete your Five Elements data or your account |
 | Tongue photos and derived features | If you submit | Tongue analysis and history | Same as other records |
 | AI-generated replies and reports | Yes | Show results and history | Same as other records |
 | Operational / security logs | Yes | Security, abuse prevention, troubleshooting | As needed for those purposes or to meet legal obligations |
@@ -42,11 +43,11 @@
 
 **We collect** the categories in the table above when you use the related feature.
 
-**We do not collect** Apple Sign In **email addresses** (even when Apple’s token includes an email claim). We do not collect data for advertising tracking, selling data to brokers, or building marketing profiles from your health content.
+**We do not use or store email addresses supplied by Apple or Google sign-in**, even if the provider includes one in a token. We do not collect data for advertising tracking, selling data to brokers, or building marketing profiles from your health content.
 
-We use the system photo picker for the tongue photo or profile image you choose. iOS controls photo permissions and lets you change the access you grant. Huloloo uses only the image you select to upload. We do not scan your library or request contacts, microphone, calendars, SMS, or precise location. Network use still involves IP addresses.
+We use the system photo picker for the tongue photo or profile image you choose. iOS controls photo permissions and lets you change the access you grant. Huloloo uses only the image you select. When you confirm a profile photo, the App uploads it to our servers, where we store it with your account, and caches it on your device. We resize the uploaded avatar and remove its image metadata. It uploads a tongue photo only when you confirm the analysis. We do not scan your library or request contacts, microphone, calendars, SMS, or precise location. Network use still involves IP addresses.
 
-**Platform sign-in:** On Apple devices, Sign in with Apple gives us an app-scoped identifier and auth credentials—not your Apple password. You can enter a display name and choose an optional profile photo. If an Apple display name is provided, we use it only to set a nickname when you have none. We **do not store your email** from Apple.
+**Platform sign-in:** Apple and Google provide authentication credentials that let us verify your provider-specific account identifier. We use the verified identifier to associate your Huloloo account with your records. We do not receive your platform password. You can edit your first name, last name and optional avatar in the App. When Apple supplies a name, we may use it to initialize a blank profile. Signing in with a different provider creates a separate account.
 
 **On your device:** Language, theme, optional Face ID / Touch ID lock preferences, and local drafts may stay on the device. Clearing local data is not the same as deleting server data.
 
@@ -67,7 +68,7 @@ Consultation text is processed on systems we manage, including retrieval-augment
 
 API calls do not attach your sign-in identifier or avatar. Text and images may still identify you.
 
-**Separate consent:** Before a feature first sends data to third-party AI, we describe the recipient, data and purpose and ask you to confirm. You can decline or withdraw permission for consultation and reports, tongue analysis, daily check-ins, and Five Elements in Data Management. Choices are stored on this device. Withdrawal stops future transfers for that feature on this device. You can still view and delete saved records.
+**Separate consent:** Before a feature first sends data to third-party AI, we describe the recipient, data and purpose and ask you to confirm. You can decline the request or withdraw permission for consultation and reports, tongue analysis, daily check-ins, and Five Elements in Settings under Permissions. Choices are stored on this device. Withdrawal stops future transfers for that feature on this device. You can still view and delete saved records.
 
 ## 5. How we use data
 
@@ -78,7 +79,7 @@ API calls do not attach your sign-in identifier or avatar. Text and images may s
 
 **Legal bases (where required):** Basic service under our agreement with you; sensitive health processing and third-party AI under your **explicit consent**; legal obligations under applicable law.
 
-**Infrastructure:** We use **Tencent** cloud services for storage and networking in **China** (primary and backup). See [Tencent Cloud privacy documentation](https://cloud.tencent.cn/document/product/301/11470). Apple provides iOS distribution and Sign in with Apple under its own policies. Stores for future platforms may apply their own policies.
+**Infrastructure:** We use **Tencent** cloud services for storage and networking in **China** (primary and backup). See [Tencent Cloud privacy documentation](https://cloud.tencent.cn/document/product/301/11470). Apple provides iOS distribution and Sign in with Apple. Google provides Google sign-in. Each provider handles authentication under its own policies. Stores for future platforms may apply their own policies.
 
 ## 6. Health content and your responsibilities
 
@@ -92,7 +93,7 @@ Huloloo App is for people **18 years or older**. We do not knowingly build healt
 
 ## 8. Storage, retention and transfers
 
-Health records and tongue photos are stored on servers we manage in **China** (primary and backup). The App retrieves your cloud records from our servers. Your device settings control iOS device backups.
+Names, avatars, health records and tongue photos are stored on servers we manage in **China** (primary and backup). The App retrieves your profile and cloud records from our servers. You can remove your profile photo in Data Management. Your device settings control iOS device backups.
 
 We keep your records, including consultation messages, long term so you can review them and use your history. After you confirm a deletion in the App, we delete the selected data from active systems during that request. Account deletion also removes the account and its associated active records. Backup copies expire under their separate retention schedules. AI providers handle copies they receive under the applicable API terms.
 
@@ -106,8 +107,8 @@ We use measures appropriate to the risk, including HTTPS, access controls and le
 
 ## 10. Your rights and choices
 
-- In **Data Management**, you can delete conversations, tongue photos and analyses, health summaries, daily records, Five Elements data, or your profile photo. You can also delete your account or withdraw consent for each AI feature.
-- For account deletion on iOS, confirm with the Apple account you used to sign in. We revoke the Sign in with Apple authorization for Huloloo and delete your Huloloo account and associated data from active systems. Signing out or uninstalling leaves your cloud records available until you delete them or your account.
+- In **Data Management**, you can delete conversations, tongue photos and analyses, health summaries or your saved profile photo. You can also delete your account there. To withdraw a saved AI permission, open **Permissions** in Settings. Daily check-in requests permission for each submission.
+- For account deletion on iOS, confirm with the Apple or Google account you used to sign in. We delete your Huloloo account and associated data from active systems. For Apple sign-in, we also revoke the Sign in with Apple authorization for Huloloo. Signing out or uninstalling leaves your cloud records available until you delete them or your account.
 - For access, correction, deletion, portability, restriction, objection or questions, email us below. We respond within the applicable legal deadlines.
 
 ## 11. Changes
