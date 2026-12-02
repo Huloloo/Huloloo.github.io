@@ -1,12 +1,12 @@
 # Terms of Service
 
-**Last updated:** 2026-11-13
+**Last updated:** 2026-12-02
 
 ## 1. General
 
 1.1 These Terms are between you and **Yaobuer (Shanghai) Biotechnology Co., Ltd.** (the “Company”, “we”, “us” or “our”) and govern your use of **Huloloo App** and its services. The Company is domiciled at No. 700 Yishan Road, Xuhui District, Shanghai, China.
 
-1.2 Before you register, sign in or use features that need the network, read these Terms and our [Privacy Policy](https://en.huloloo.com/privacy/). By using Huloloo App, you agree to both. If you do not agree, do not use Huloloo App.
+1.2 Before you use features that need the network, read these Terms and our [Privacy Policy](https://en.huloloo.com/privacy/). By using Huloloo App, you agree to both. If you do not agree, do not use Huloloo App.
 
 1.3 Accepting these Terms does **not** authorize third-party AI processing of health information; that requires separate consent as described in the Privacy Policy.
 
@@ -24,13 +24,13 @@
 
 2.3 We may change features as the product evolves. What Huloloo App offers at the time of use applies.
 
-## 3. User accounts
+## 3. App identity and your device
 
-3.1 You sign in with the method we support on your device (for example Sign in with Apple or Google on iOS).
+3.1 **No third-party platform login.** Current Huloloo App builds do **not** require or offer Sign in with Apple, Google sign-in, or similar platform authorization to use the service.
 
-3.2 You are responsible for your device and platform account security. You may edit your first and last name and select an optional profile photo. Huloloo saves your changes with your account and caches them on your signed-in device.
+3.2 Huloloo App assigns a **random identifier on your device** so we can store your records on our servers for that install. You are responsible for your device’s physical security and backups. You may edit your display name, optional profile photo, and other fields you choose to provide. Huloloo saves your changes with your server record and caches them on your device.
 
-3.3 **Platform sign-in:** We use your verified Apple or Google identifier to recognize your account. We do not use or store your email address from platform sign-in. Account support uses your in-app data and, if you contact us, the email **you** choose to send.
+3.3 **Deletion:** You can delete your account and associated server data from Settings. That action is permanent. See the Privacy Policy for retention details.
 
 3.4 **Optional device lock:** You may enable Face ID, Touch ID or equivalent local authentication to require verification before opening Huloloo App. Biometrics are handled by your device operating system, not by us.
 
@@ -38,7 +38,7 @@
 
 4.1 Our [Privacy Policy](https://en.huloloo.com/privacy/) describes personal data processing, including third-party AI, retention and your rights. It is part of your relationship with us.
 
-4.2 This English page is the web reference at **https://en.huloloo.com/terms/**. Huloloo App opens these URLs in your default browser from settings and sign-in.
+4.2 This English page is the web reference at **https://en.huloloo.com/terms/**. Huloloo App opens these URLs from Settings.
 
 ## 5. AI and automated processing
 

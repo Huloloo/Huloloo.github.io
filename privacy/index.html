@@ -13,7 +13,7 @@
   <main class="legal-main">
     <div class="wrap legal-doc">
 <h1>Privacy Policy</h1>
-<p><strong>Last updated:</strong> 2026-11-13</p>
+<p><strong>Last updated:</strong> 2026-12-02</p>
 <h2>Permissions</h2>
 <table>
 <thead><tr>
@@ -26,7 +26,7 @@
 <tr>
 <td>Internet</td>
 <td>Yes</td>
-<td>Sign-in, sync health records, consultation and tongue analysis, security</td>
+<td>Sync health records, consultation and tongue analysis, security</td>
 <td>Data sent to our servers and, with your consent, to third-party AI APIs we describe below</td>
 <td>Core online features do not work</td>
 </tr>
@@ -45,11 +45,11 @@
 <td>Avatar selection or gallery-based tongue analysis unavailable</td>
 </tr>
 <tr>
-<td>Account sign-in (Apple or Google)</td>
-<td>Yes for account features</td>
-<td>Create and secure your account</td>
-<td>We receive platform identifiers and auth tokens, not your platform password</td>
-<td>Account-based features unavailable</td>
+<td>Third-party account sign-in (Apple or Google)</td>
+<td><strong>No</strong> on current Huloloo App builds</td>
+<td>—</td>
+<td>We do <strong>not</strong> ask you to authorize Apple, Google, or similar platform logins to use the App</td>
+<td>—</td>
 </tr>
 <tr>
 <td>Local authentication (e.g. Face ID / Touch ID)</td>
@@ -75,16 +75,16 @@
 <th>Retention</th>
 </tr></thead><tbody>
 <tr>
-<td>Account sign-in data</td>
+<td>App-scoped device identifier</td>
 <td>Yes</td>
-<td>Account, security, linking your records</td>
+<td>Link your records to this install on our servers (a random UUID generated on your device)</td>
 <td>Until account deletion</td>
 </tr>
 <tr>
-<td>Email from Apple or Google sign-in</td>
+<td>Platform sign-in identifiers, email, or contact from Apple or Google</td>
 <td><strong>No</strong></td>
 <td>—</td>
-<td><strong>Not used or stored</strong></td>
+<td><strong>Not collected</strong></td>
 </tr>
 <tr>
 <td>Optional first and last name</td>
@@ -150,7 +150,7 @@
 <h2>1. General provisions</h2>
 <ul class="legal-list">
 <li><strong>Yaobuer (Shanghai) Biotechnology Co., Ltd.</strong> (“we”, “us” or “our”) operates <strong>Huloloo App</strong>, a mobile wellness and health-record tool. Our registered address is No. 700 Yishan Road, Xuhui District, Shanghai, China. This Privacy Policy explains what we collect, how we use it, how we share it, how long we keep it, and your choices.</li>
-<li>Huloloo App includes account sign-in, wellness consultations, tongue-image analysis, health records and related support on the platforms and in the territories where we distribute it.</li>
+<li>Huloloo App lets you use wellness consultations, tongue-image analysis, health records and related support <strong>without</strong> authorizing third-party platform sign-in. A random device identifier on your phone links your records to our servers for that install.</li>
 <li><strong>Distribution:</strong> Huloloo App is <strong>not offered on the China mainland App Store</strong>. This English policy at <strong>https://en.huloloo.com/privacy/</strong> applies where you lawfully obtain Huloloo App.</li>
 <li><strong>Sensitive information:</strong> Consultation text, tongue photos and inferred health characteristics may be sensitive personal data. Removing a name does not make them anonymous. Do not submit IDs, others’ health data, full-face photos unrelated to the service, or unrelated personal content.</li>
 <li>By using Huloloo App, you acknowledge this Policy. If you do not agree, stop using Huloloo App.</li>
@@ -158,9 +158,9 @@
 </ul>
 <h2>2. What we collect and what we do not collect</h2>
 <p><strong>We collect</strong> the categories in the table above when you use the related feature.</p>
-<p><strong>We do not use or store email addresses supplied by Apple or Google sign-in</strong>, even if the provider includes one in a token. We do not collect data for advertising tracking, selling data to brokers, or building marketing profiles from your health content.</p>
+<p><strong>We do not use Sign in with Apple, Google sign-in, or similar platform logins</strong> on current Huloloo App builds, and we <strong>do not collect</strong> platform profile data, email, or contacts from those providers. We do not collect data for advertising tracking, selling data to brokers, or building marketing profiles from your health content.</p>
 <p>We use the system photo picker for the tongue photo or profile image you choose. iOS controls photo permissions and lets you change the access you grant. Huloloo uses only the image you select. When you confirm a profile photo, the App uploads it to our servers, where we store it with your account, and caches it on your device. We resize the uploaded avatar and remove its image metadata. It uploads a tongue photo only when you confirm the analysis. We do not scan your library or request contacts, microphone, calendars, SMS, or precise location. Network use still involves IP addresses.</p>
-<p><strong>Platform sign-in:</strong> Apple and Google provide authentication credentials that let us verify your provider-specific account identifier. We use the verified identifier to associate your Huloloo account with your records. We do not receive your platform password. You can edit your first name, last name and optional avatar in the App. When Apple supplies a name, we may use it to initialize a blank profile. Signing in with a different provider creates a separate account.</p>
+<p><strong>App identity:</strong> Huloloo App creates a server-side record tied to a <strong>random UUID stored on your device</strong> (not your Apple ID, Google account, phone number, or advertising identifier). You can edit your display name, optional avatar, and other profile fields you choose to enter. We do not pull your name or photo from Apple, Google, or the platform contact list.</p>
 <p><strong>On your device:</strong> Language, theme, optional Face ID / Touch ID lock preferences, and local drafts may stay on the device. Clearing local data is not the same as deleting server data.</p>
 <h2>3. Platform permissions we request</h2>
 <p>We ask for permissions in context when a feature needs them. You can change or revoke them in device settings. Revoking camera or photo access does not delete content already uploaded (see Section 10).</p>
@@ -190,7 +190,7 @@
 <td>China — provider retention depends on the applicable API terms and configuration. See <a href="https://help.aliyun.com/zh/model-studio/faq-about-alibaba-cloud-model-studio">Alibaba Cloud Model Studio data handling FAQ</a></td>
 </tr>
 </tbody></table>
-<p>API calls do not attach your sign-in identifier or avatar. Text and images may still identify you.</p>
+<p>API calls to third-party models do not attach your device identifier or avatar. Text and images may still identify you.</p>
 <p><strong>Separate consent:</strong> Before a feature first sends data to third-party AI, we describe the recipient, data and purpose and ask you to confirm. You can decline the request or withdraw permission for consultation and reports, tongue analysis, daily check-ins, and Five Elements in Settings under Permissions. Choices are stored on this device. Withdrawal stops future transfers for that feature on this device. You can still view and delete saved records.</p>
 <h2>5. How we use data</h2>
 <ul class="legal-list">
@@ -200,7 +200,7 @@
 <li>We <strong>do not</strong> use your consultations, tongue photos, records or results to train or fine-tune our own models for other users. Where our contracts and provider settings allow, we configure third-party AI services <strong>not to use your content for model training</strong>; <strong>caching, abuse prevention, billing and provider-specific retention may still apply</strong> (see Section 4 and each provider’s policy).</li>
 </ul>
 <p><strong>Legal bases (where required):</strong> Basic service under our agreement with you; sensitive health processing and third-party AI under your <strong>explicit consent</strong>; legal obligations under applicable law.</p>
-<p><strong>Infrastructure:</strong> We use <strong>Tencent</strong> cloud services for storage and networking in <strong>China</strong> (primary and backup). See <a href="https://cloud.tencent.cn/document/product/301/11470">Tencent Cloud privacy documentation</a>. Apple provides iOS distribution and Sign in with Apple. Google provides Google sign-in. Each provider handles authentication under its own policies. Stores for future platforms may apply their own policies.</p>
+<p><strong>Infrastructure:</strong> We use <strong>Tencent</strong> cloud services for storage and networking in <strong>China</strong> (primary and backup). See <a href="https://cloud.tencent.cn/document/product/301/11470">Tencent Cloud privacy documentation</a>. Apple provides iOS distribution and optional Face ID / Touch ID APIs on your device; we do not receive biometric data. App stores for future platforms may apply their own policies.</p>
 <h2>6. Health content and your responsibilities</h2>
 <ul class="legal-list">
 <li>Huloloo App provides <strong>general wellness information</strong>, not diagnosis or treatment. AI output can be wrong or incomplete.</li>
