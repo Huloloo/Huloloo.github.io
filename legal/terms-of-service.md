@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Last updated:** 2026-12-02
+**Last updated:** 2026-12-04
 
 ## 1. General
 
@@ -18,11 +18,13 @@
 
 ## 2. Service content
 
-2.1 Huloloo App lets you keep daily health notes, submit text consultations, capture or select tongue photos for feature analysis, and view records and reports. It does not provide clinical care, prescriptions, drug sales, payments, orders or delivery.
+2.1 Huloloo App lets you keep daily health notes, submit text consultations, capture or select tongue photos for feature analysis, view records and reports, and—where offered—book optional **1:1 expert reading** delivered as digital content. It does not provide clinical care, prescriptions, physical goods, shipping, or in-person medical services.
 
 2.2 **Not medical advice.** Content is for personal wellness records and general information only—not diagnosis, treatment or prevention of disease. “Consultation” or “tongue report” does not create a doctor–patient relationship or a clinical diagnosis.
 
 2.3 We may change features as the product evolves. What Huloloo App offers at the time of use applies.
+
+2.4 **Optional expert reading (in-app purchase).** Where enabled, you may purchase a **consumable** digital session through **Apple in-app purchase** (not a subscription). The price is shown in the App before you pay. Apple processes payment; we do not store your card details. Refunds and payment disputes follow Apple’s rules. Buying expert reading does **not** require Sign in with Apple or Google sign-in for your Huloloo identity (see Section 3).
 
 ## 3. App identity and your device
 

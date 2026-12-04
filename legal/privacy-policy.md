@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** 2026-12-02
+**Last updated:** 2026-12-04
 
 ## Permissions
 
@@ -19,12 +19,14 @@
 | --- | --- | --- | --- |
 | App-scoped device identifier | Yes | Link your records to this install on our servers (a random UUID generated on your device) | Until account deletion |
 | Platform sign-in identifiers, email, or contact from Apple or Google | **No** | — | **Not collected** |
-| Optional first and last name | If you provide a name | Display your chosen name and sync it across devices signed into the same Huloloo account | Until replaced, removed, or the account is deleted |
-| Optional avatar | If you select and confirm a photo | Store it with your account and cache it on your signed-in device | Until replaced, removed, or the account is deleted |
+| Optional first and last name | If you provide a name | Display your chosen name on this device install | Until replaced, removed, or the account is deleted |
+| Optional avatar | If you select and confirm a photo | Store it with your device-scoped record and cache it on your device | Until replaced, removed, or the account is deleted |
 | Consultation messages and health records you enter | Yes | Consultation, records, analysis and history | Kept long term until you delete the relevant records or your account |
 | Optional date of birth | If you enter it in Profile or Five Elements | Saved to your Five Elements profile and cached on your device for future calculations | Until you delete your Five Elements data or your account |
 | Tongue photos and derived features | If you submit | Tongue analysis and history | Same as other records |
 | AI-generated replies and reports | Yes | Show results and history | Same as other records |
+| Optional 1:1 expert reading (paid) | If you book and message | Human staff reply using your message and relevant chart / daily context | Same as other records for the booking thread |
+| Apple in-app purchase metadata | If you buy expert reading | Verify the purchase with Apple, link it to your booking, prevent fraud | Transaction and product identifiers and verification payloads—not used to log you in |
 | Operational / security logs | Yes | Security, abuse prevention, troubleshooting | As needed for those purposes or to meet legal obligations |
 | Support email you send us | If you contact us | Respond to requests | As needed for the request |
 | Advertising ID / ad tracking | No | — | — |
@@ -79,7 +81,7 @@ API calls to third-party models do not attach your device identifier or avatar. 
 
 **Legal bases (where required):** Basic service under our agreement with you; sensitive health processing and third-party AI under your **explicit consent**; legal obligations under applicable law.
 
-**Infrastructure:** We use **Tencent** cloud services for storage and networking in **China** (primary and backup). See [Tencent Cloud privacy documentation](https://cloud.tencent.cn/document/product/301/11470). Apple provides iOS distribution and optional Face ID / Touch ID APIs on your device; we do not receive biometric data. App stores for future platforms may apply their own policies.
+**Infrastructure:** We use **Tencent** cloud services for storage and networking in **China** (primary and backup). See [Tencent Cloud privacy documentation](https://cloud.tencent.cn/document/product/301/11470). Apple provides iOS distribution, optional Face ID / Touch ID APIs on your device, and **in-app purchase processing** when you buy expert reading. We do not receive biometric data or your Apple ID password. Payment is handled by Apple under [Apple’s privacy policy](https://www.apple.com/legal/privacy/); we receive only what StoreKit and our servers need to validate the transaction and deliver the digital service. App stores for future platforms may apply their own policies.
 
 ## 6. Health content and your responsibilities
 
@@ -108,12 +110,12 @@ We use measures appropriate to the risk, including HTTPS, access controls and le
 ## 10. Your rights and choices
 
 - In **Data Management**, you can delete conversations, tongue photos and analyses, health summaries or your saved profile photo. You can also delete your account there. To withdraw a saved AI permission, open **Permissions** in Settings. Daily check-in requests permission for each submission.
-- For account deletion on iOS, confirm with the Apple or Google account you used to sign in. We delete your Huloloo account and associated data from active systems. For Apple sign-in, we also revoke the Sign in with Apple authorization for Huloloo. Signing out or uninstalling leaves your cloud records available until you delete them or your account.
+- **Account deletion:** In Settings you can delete the **device-scoped account** and associated server data for this install. Current builds do **not** use Sign in with Apple or Google sign-in for Huloloo identity—no separate platform de-authorization step. Clearing the App or signing out of a **sandbox Apple ID** used only for App Store payments does **not** delete your Huloloo records; use Data Management or account deletion in the App. Uninstalling without deletion may leave cloud records until you delete them or the account.
 - For access, correction, deletion, portability, restriction, objection or questions, email us below. We respond within the applicable legal deadlines.
 
 ## 11. Changes
 
-This Policy is published at **https://en.huloloo.com/privacy/**. Huloloo App opens this URL in your default browser when you choose Privacy settings or sign-in links.
+This Policy is published at **https://en.huloloo.com/privacy/**. Huloloo App opens this URL in your default browser from Settings.
 
 ## Contact
 
